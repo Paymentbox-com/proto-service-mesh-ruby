@@ -1,5 +1,8 @@
 # proto-service-mesh-ruby
 
+> This repository has moved to [proto-service-mesh/ruby](https://github.com/Paymentbox-com/proto-service-mesh/tree/main/ruby) and is archived. The gem `proto_service_mesh` keeps
+> its name, and its releases are tagged `ruby/vX.Y.Z`.
+
 proto-service-mesh-ruby is the Ruby implementation of the
 [Proto Service Mesh API](https://github.com/Paymentbox-com/proto-service-mesh-api).
 It carries protobuf messages over any transport that implements the
